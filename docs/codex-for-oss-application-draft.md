@@ -5,7 +5,7 @@ and the maintainer confirms submission.
 
 ## Repository URL
 
-`https://github.com/<owner>/agent-workflow-command-kit`
+`https://github.com/yuzhousimon-hash/agent-workflow-command-kit`
 
 ## Role
 
