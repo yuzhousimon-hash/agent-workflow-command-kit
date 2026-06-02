@@ -1,0 +1,17 @@
+{
+  "pack": "agent-workflow-command-kit",
+  "version": "v0.1",
+  "workflows": [
+    "context-handoff",
+    "state-pickup",
+    "session-recap",
+    "adversarial-audit",
+    "prompt-brief-builder",
+    "safe-iteration-backup",
+    "environment-check"
+  ],
+  "validation": {
+    "command": "python scripts/validate_workflows.py",
+    "required_before_publish": true
+  }
+}
